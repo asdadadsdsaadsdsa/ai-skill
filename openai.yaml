@@ -1,7 +1,7 @@
 interface:
-  display_name: AI电影资产设计
-  short_description: 电影美术总监式设计：主角四种视觉参考、性格化服化道、场景道具与影视海报
-  default_prompt: 使用 $ai-film-asset-designer 解读剧本，为每位新主角先展示至少4种可视化参考，基于性格设计服化道，再完成人物、场景、道具与影视海报资产。
+  display_name: AI电影剧本导演分析
+  short_description: 安排每场人物站位和走位，细化对白与听者表演，生成连续分镜和动作预演
+  default_prompt: 用 $ai-film-script-director 先分析剧本，按场安排人物站位、走位与视线，再把说话和听话双方的表演写进约30秒一组的完整分镜。保留原台词，复杂动作附关键帧和分段提示词。
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 policy:
